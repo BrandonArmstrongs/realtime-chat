@@ -1,0 +1,11 @@
+{
+  "name": "realtime-chat",
+  "version": "1.0.0",
+  "main": "server.js",
+  "type": "module",
+  "dependencies": {
+    "express": "^4.19.2",
+    "ws": "^8.17.0",
+    "googleapis": "^144.0.0"
+  }
+}
